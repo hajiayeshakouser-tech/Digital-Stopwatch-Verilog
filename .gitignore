@@ -1,0 +1,10 @@
+*.jou
+*.log
+*.str
+*.wdb
+*.vcd
+.Xil/
+.cache/
+.hw/
+.runs/
+
